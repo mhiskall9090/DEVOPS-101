@@ -360,6 +360,42 @@
       "artifacts": [
         "Sample_2026_12_19_22_02"
       ]
+    },
+    "/home/runner/work/DEVOPS-101/DEVOPS-101/contracts/Sample_2026_12_24_23_46.sol": {
+      "lastModificationDate": 1798156006991,
+      "contentHash": "f609edcf1a74da03340510a8edb9ddec",
+      "sourceName": "contracts/Sample_2026_12_24_23_46.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "Sample_2026_12_24_23_46"
+      ]
     }
   }
 }
