@@ -218,8 +218,8 @@
       ]
     },
     "/home/runner/work/DEVOPS-101/DEVOPS-101/contracts/Sample_2026_12_24_23_46.sol": {
-      "lastModificationDate": 1798156006991,
-      "contentHash": "f609edcf1a74da03340510a8edb9ddec",
+      "lastModificationDate": 1798654268569,
+      "contentHash": "524aeeaa500ef8df27318dfc57de1152",
       "sourceName": "contracts/Sample_2026_12_24_23_46.sol",
       "solcConfig": {
         "version": "0.8.20",
